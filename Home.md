@@ -1,1 +1,1 @@
-Welcome to the davo-mcikit-android wiki!
+[Documentação](https://github.com/merci-app/davo-mcikit-android/wiki/Documenta%C3%A7%C3%A3o)
