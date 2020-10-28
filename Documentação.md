@@ -14,7 +14,7 @@ repositório que irá permitir o download do mci-kit:
 ```groovy
 maven { url 'https://jitpack.io' } //Permite o funcionamento de algumas dependências do mci-kit
 
-maven { url 'url 'https://dl.bintray.com/merci-app/merci-kit-davo'' }
+maven { url 'https://dl.bintray.com/merci-app/merci-kit-davo' }
 ```
 
 Em seguida adicione adicione a dependência mci-kit no gradle do seu aplicativo:
